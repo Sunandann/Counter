@@ -286,4 +286,8 @@ export default function App() {
       </div>
     </>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 45c5f23931b8a1f42d1fb4ac40a6be85987a4c34
